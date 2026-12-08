@@ -1,4 +1,3 @@
-
 ## 📁 Super Simple Project Structure
 ```python
 your_project/
