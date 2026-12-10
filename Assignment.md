@@ -1,5 +1,6 @@
 # Flask Web Development Project Ideas
 
+
 This repository contains **75 Flask web development project ideas** categorized into **Beginner, Intermediate, and Advanced** levels.
 
 ##  Projects (1-25)
