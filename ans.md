@@ -4,7 +4,7 @@
 
 ### Identifiers:
 Identifiers are names used to identify variables, functions, classes, modules, etc.
-- Must start with a letter (A-Z, a-z) or an underscore (_)
+- Must start with aletter (A-Z, a-z) or an underscore (_)
 - Can contain letters, digits, and underscores
 - Cannot use keywords like `for`, `if`, `else`, `class`, etc.
 - Are case-sensitive: `Name` and `name` are different.
