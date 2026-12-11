@@ -8,6 +8,7 @@ Identifiers are names used to identify variables, functions, classes, modules, e
 - Can contain letters, digits, and underscores
 - Cannot use keywords like `for`, `if`, `else`, `class`, etc.
 - Are case-sensitive: `Name` and `name` are different.
+  
 
 
 ### Operators:
