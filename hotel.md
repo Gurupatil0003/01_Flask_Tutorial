@@ -1,5 +1,4 @@
 ```python
-
 from pymongoimport MongoClient
 
 # Connect to MongoDB
