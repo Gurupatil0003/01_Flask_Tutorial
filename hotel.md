@@ -1,5 +1,5 @@
 ```python
-from pymongo import MongoClient
+from pymongoimport MongoClient
 
 # Connect to MongoDB
 client = MongoClient("mongodb://localhost:27017/")
