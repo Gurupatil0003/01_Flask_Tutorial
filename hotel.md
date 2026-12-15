@@ -1,4 +1,4 @@
-```python
+```pythons
 from pymongoimport MongoClient
 
 # Connect to MongoDB
